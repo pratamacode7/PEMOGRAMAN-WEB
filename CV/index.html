@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Meilandri Salva Saputra Pratama</title>
+    <!-- Import Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Import FontAwesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Pengaturan Dasar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #e2e8f0; /* Warna abu-abu kebiruan terang */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        /* Wadah Utama CV */
+        .resume-container {
+            display: flex;
+            background-color: #ffffff;
+            max-width: 900px;
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden; /* Biar sudut membulatnya rapi */
+        }
+
+        /* --- KOLOM KIRI (SIDEBAR) --- */
+        .sidebar {
+            background-color: #1e293b; /* Warna biru gelap */
+            color: #f8fafc;
+            width: 35%;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #3b82f6; /* Garis biru terang di foto */
+            margin-bottom: 20px;
+        }
+
+        .sidebar h1 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            line-height: 1.2;
+        }
+
+        .sidebar h2 {
+            font-size: 14px;
+            font-weight: 400;
+            color: #94a3b8;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .contact-info li {
+            list-style: none;
+            margin-bottom: 15px;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            color: #3b82f6;
+            font-size: 18px;
+            width: 30px; /* Biar ikon sejajar */
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-links a {
+            color: #f8fafc;
+            background-color: #334155;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: #3b82f6;
+            transform: translateY(-3px);
+        }
+
+        /* --- KOLOM KANAN (KONTEN UTAMA) --- */
+        .main-content {
+            width: 65%;
+            padding: 50px 40px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title i {
+            color: #3b82f6;
+            margin-right: 12px;
+            font-size: 22px;
+        }
+
+        .section-title::after {
+            content: "";
+            flex: 1;
+            height: 2px;
+            background-color: #e2e8f0;
+            margin-left: 15px;
+        }
+
+        .section-content {
+            margin-bottom: 40px;
+        }
+
+        .section-content p {
+            font-size: 14.5px;
+            line-height: 1.7;
+            color: #475569;
+            text-align: justify;
+        }
+
+        /* Item Pendidikan */
+        .education-item {
+            margin-bottom: 15px;
+        }
+
+        .education-item h4 {
+            font-size: 16px;
+            color: #1e293b;
+        }
+
+        .education-item p {
+            font-size: 14px;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        /* Tag Keahlian */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid #bfdbfe;
+            transition: 0.3s;
+        }
+
+        .skill-tag:hover {
+            background-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        /* Responsif untuk layar kecil (HP) */
+        @media (max-width: 768px) {
+            .resume-container {
+                flex-direction: column;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+            }
+            .sidebar {
+                padding: 30px 20px;
+            }
+            .main-content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        
+        <!-- KOLOM KIRI -->
+        <aside class="sidebar">
+            <!-- Pastikan nama file foto sesuai -->
+            <img src="formal.JPG" alt="Foto Profil" class="profile-img">
+            <h1>Meilandri Salva Saputra Pratama</h1>
+            <h2>MAHASISWA TEKNIK INFORMATIKA</h2>
+
+            <ul class="contact-info">
+                <li><i class="fa-solid fa-location-dot"></i> Samarinda, Kalimantan Timur</li>
+                <li><i class="fa-solid fa-envelope"></i> 2511102441302@umkt.ac.id</li>
+                <li><i class="fa-solid fa-university"></i> Universitas Muhammadiyah Kalimantan Timur</li>
+            </ul>
+
+            <div class="social-links">
+                <a href="https://github.com/pratamacode7" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/pratamasputra_#" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </aside>
+
+        <!-- KOLOM KANAN -->
+        <main class="main-content">
+            
+            <!-- Tentang Saya -->
+            <div class="section-content">
+                <h3 class="section-title"><i class="fa-solid fa-user"></i> Tentang Saya</h3>
+                <p>Mahasiswa Teknik Informatika (Semester 3) UMKT yang antusias mendalami Web Development dan teknologi Cloud. Memiliki rasa ingin tahu tinggi, dibuktikan dengan konsistensi menyelesaikan 100+ modul di Google Cloud Skill. Saat ini fokus memperkuat dasar pemrograman untuk diterapkan pada proyek nyata.</p>
+            </div>
+
+            <!-- Pendidikan -->
+            <div class="section-content">
+                <h3 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Pendidikan</h3>
+                <div class="education-item">
+                    <h4>S1 Teknik Informatika</h4>
+                    <p>Universitas Muhammadiyah Kalimantan Timur (UMKT) | 2025- Sekarang</p>
+                </div>
+                <div class="education-item">
+                    <h4>SMK Negeri 2 Tenggarong</h4>
+                    <p>Program Keahlian Teknik Komputer dan Jaringan | 2022 - 2025</p>
+                </div>
+            </div>
+
+            <!-- Keahlian / Skills -->
+            <div class="section-content">
+                <h3 class="section-title"><i class="fa-solid fa-code"></i> Keahlian</h3>
+                <div class="skills-container">
+                    <span class="skill-tag">HTML5 & CSS</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">Dasar Google Cloud (GCP)</span>
+                    <span class="skill-tag">Konsep Dasar AI</span>
+                    <span class="skill-tag">Kerja Sama Tim</span>
+                </div>
+            </div>
+            <!-- Sertifikasi -->
+                <div class="section-content">
+                <h3 class="section-title"><i class="fa-solid fa-award"></i> Sertifikasi</h3>
+    <ul>
+        <li><strong>Google Cloud Skill Arcade</strong> (2026)<br>
+            <ul style="margin-top: 5px; margin-bottom: 8px; color: #555;">
+                <li>Google DeepMind: Train A Small Language Model (Advanced)</li>
+                <li>Deploy Multi-Agent Architectures (Advanced)</li>
+                <li>Implement CI/CD Pipelines on Google Cloud (Intermediate)</li>
+                <li>Cloud Architecture: Design, Implement, and Manage (Intermediate)</li>
+                <li>Mitigate Threats and Vulnerabilities with Security Command Center (Intermediate)</li>
+            </ul>
+            <a href="https://www.skills.google/public_profiles/aa0088a7-38fc-4bc5-b5d2-7f4f10598271" target="_blank" style="color: #0366d6; text-decoration: none; font-size: 14px;">Lihat Profil Publik &rarr;</a>
+        </li>
+    </ul>
+</div>
+        </main>
+
+    </div>
+
+</body>
+</html>
