@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 50%, #eff6ff 100%);
+    color: #1e293b;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.wrapper {
+    max-width: 680px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Hero Profile */
+.hero {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.avatar {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+    border: 4px solid #ffffff;
+    outline: 3px solid #38bdf8;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.role {
+    font-size: 15px;
+    font-weight: 500;
+    color: #0284c7;
+    margin-bottom: 16px;
+}
+
+.meta-badges {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.meta-badges a {
+    background: #ffffff;
+    color: #0369a1;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 25px;
+    border: 1px solid #bae6fd;
+    box-shadow: 0 2px 8px rgba(2, 132, 199, 0.06);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s ease;
+}
+
+.meta-badges a:hover {
+    transform: translateY(-2px);
+    border-color: #0284c7;
+    background: #f0f9ff;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    text-decoration: none;
+    border: 1px solid #bfdbfe;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.08);
+    transition: all 0.25s ease;
+}
+
+.social-links a:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* Kartu Konten Putih dengan Aksen Biru */
+.card {
+    background: #ffffff;
+    padding: 28px 32px;
+    border-radius: 20px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 8px 24px rgba(30, 58, 138, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.09);
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 14px;
+}
+
+.card p {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: #475569;
+}
+
+/* Timeline Pendidikan */
+.timeline-item {
+    padding: 14px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.timeline-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.time-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 3px;
+}
+
+.year {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* List Sertifikat */
+.sub-text {
+    font-weight: 600;
+    color: #0284c7 !important;
+    margin-bottom: 12px;
+}
+
+.cert-list {
+    margin-left: 20px;
+    margin-bottom: 24px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Tombol Aksi */
+.action-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.4);
+}
+
+.btn-outline {
+    background: #ffffff;
+    color: #2563eb;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1.5px solid #bfdbfe;
+    transition: all 0.25s ease;
+}
+
+.btn-outline:hover {
+    background: #eff6ff;
+    border-color: #2563eb;
+}
