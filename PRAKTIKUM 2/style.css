@@ -223,3 +223,16 @@ body {
     background: #eff6ff;
     border-color: #2563eb;
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 30px 16px;
+    }
+    .card {
+        padding: 22px 18px;
+    }
+    .time-header {
+        flex-direction: column;
+        gap: 2px;
+    }
+}
