@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Mahasiswa</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Data Mahasiswa</h1>
+            <p>Contoh penggunaan berbagai function JavaScript untuk mengolah data mahasiswa.</p>
+            <label for="pencarian">Cari nama atau NIM:</label>
+            <input id="pencarian" type="search" placeholder="Cari nama atau NIM...">
+            <label for="filter-jurusan">Filter prodi:</label>
+            <select id="filter-jurusan">
+                <option value="">Semua Prodi</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Teknik Sipil">Teknik Sipil</option>
+                <option value="Teknik Geologi">Teknik Geologi</option>
+            </select>
+        </header>
+
+        <section aria-labelledby="judul-data">
+            <h2 id="judul-data">Daftar Mahasiswa</h2>
+            <p id="jumlah-mahasiswa"></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>NIM</th>
+                        <th>Nama</th>
+                        <th>Program Studi</th>
+                    </tr>
+                </thead>
+                <tbody id="daftar-mahasiswa"></tbody>
+            </table>
+            <p id="pesan-kosong" hidden>Tidak ada mahasiswa yang cocok dengan pencarian.</p>
+        </section>
+
+    </main>
+    <script src="TUGAS_4.js"></script>
+</body>
+</html>
